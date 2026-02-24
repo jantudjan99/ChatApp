@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<title>Chat App</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="firebase.js"></script>
+<script type="module" src="app.js" defer></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/12.9.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.9.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.9.0/firebase-firestore-compat.js"></script>
+
+</head>
+<body>
+<div id="auth">
+    <h2>Prijava / Registracija</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Lozinka">
+    <div id="authWarning" class="warning"></div>
+    <button id="registerBtn">Registracija</button>
+    <button id="loginBtn">Prijava</button>
+</div>
+
+<div id="main" style="display:none;">
+    <h2>ChatApp</h2>
+    <h3 id="welcomeMessage"></h3>
+    <button id="logoutBtn">Odjava</button>
+    <h3>Registrirani korisnici</h3>
+    <ul id="usersList" class="users-list"></ul>
+    <div id="chatWindow">
+        <div id="chatHeader">Odaberite korisnika za dopisivanje</div>
+        <div id="messages"></div>
+        <input id="msgInput" placeholder="Nova poruka...">
+        <button id="sendBtn">Pošalji</button>
+        <canvas id="chart"></canvas>
+    </div>
+</div>
+</body>
+</html>
